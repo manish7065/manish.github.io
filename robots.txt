@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manish7065.github.io/manish.github.io/sitemap.xml
